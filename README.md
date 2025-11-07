@@ -13,15 +13,15 @@ It demonstrates a complete flow — user authentication, protected dashboard, an
 
 ## ✨ Features
 
-✅ Register / Login / Logout (JWT authentication)
-✅ Protected dashboard with responsive UI
-✅ Add / Edit / Delete tasks
-✅ Search and filter tasks by status & priority
-✅ User profile view & edit modal
-✅ MongoDB integration with secure password hashing
-✅ Input validation using **Zod + React Hook Form**
-✅ Toast notifications via **Sonner**
-✅ Consistent light-theme UI built with **shadcn/ui**
+- ✅ Register / Login / Logout (JWT authentication)
+- ✅ Protected dashboard with responsive UI
+- ✅ Add / Edit / Delete tasks
+- ✅ Search and filter tasks by status & priority
+- ✅ User profile view & edit modal
+- ✅ MongoDB integration with secure password hashing
+- ✅ Input validation using **Zod + React Hook Form**
+- ✅ Toast notifications via **Sonner**
+- ✅ Consistent light-theme UI built with **shadcn/ui**
 
 ---
 
@@ -41,7 +41,7 @@ It demonstrates a complete flow — user authentication, protected dashboard, an
 ### 1️⃣ Clone the repo
 
 ```bash
-git clone https://github.com/yourusername/frontend-intern-task.git
+git clone https://github.com/akashgupta157/frontend-intern-task.git
 cd frontend-intern-task
 ```
 
